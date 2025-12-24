@@ -26,7 +26,7 @@ public class UserService {
             userResponse.setEmail(existingUser.getEmail());
             userResponse.setFirstName(existingUser.getFirstName());
             userResponse.setLastName(existingUser.getLastName());
-            userResponse.setKeycloakId(existingUser.getKeycloakId()); // हे पण ॲड केले आहे कारण Response मध्ये ID पाहिजे
+            userResponse.setKeycloakId(existingUser.getKeycloakId());
             userResponse.setCreatedAt(existingUser.getCreatedAt());
             userResponse.setUpdatedAt(existingUser.getUpdatedAt());
 
